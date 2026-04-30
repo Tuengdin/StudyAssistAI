@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(214, 107, 88, 0.16), transparent 34rem),
+    linear-gradient(135deg, #fbfaf7 0%, #edf3ec 46%, #f8efe8 100%);
+  color: #17202a;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(214, 107, 88, 0.25);
+}
